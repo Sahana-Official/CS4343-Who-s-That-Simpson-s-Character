@@ -1,0 +1,23 @@
+{
+  "num_classes": 20,
+  "batch_size": 32,
+  "lr_fc": 0.001,
+  "lr_fc_phase2": 0.0003,
+  "lr_layer4": 0.0001,
+  "lr_layer3": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_frac": 0.1,
+  "min_lr_factor": 0.01,
+  "label_smoothing": 0.1,
+  "epochs_phase1": 3,
+  "epochs_phase2": 15,
+  "patience": 4,
+  "run_id": "ft_50_no_aug_seed42",
+  "exp_name": "ft_50_no_aug",
+  "train_csv": "train_50.csv",
+  "n_train_samples": 1000,
+  "augment": false,
+  "run_phase2": true,
+  "seed": 42,
+  "elapsed_sec": 545.1
+}
